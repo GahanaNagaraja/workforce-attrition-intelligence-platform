@@ -1,0 +1,7 @@
+"Gender","Department","headcount","attritions","attrition_rate_pct","avg_income"
+Female,Human Resources,20,6,30.0,7264.0
+Male,Human Resources,43,6,13.95,6371.0
+Female,Research & Development,379,43,11.35,6514.0
+Male,Research & Development,582,90,15.46,6130.0
+Female,Sales,189,38,20.11,6972.0
+Male,Sales,257,54,21.01,6950.0

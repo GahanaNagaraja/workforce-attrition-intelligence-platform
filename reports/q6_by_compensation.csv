@@ -1,0 +1,5 @@
+"income_band","headcount","attritions","attrition_rate_pct","min_income","max_income"
+Q1 – Low,368,108,29.35,1009.0,2911.0
+Q2 – Mid-Low,368,52,14.13,2911.0,4930.0
+Q3 – Mid-High,367,39,10.63,4936.0,8380.0
+Q4 – High,367,38,10.35,8381.0,19999.0

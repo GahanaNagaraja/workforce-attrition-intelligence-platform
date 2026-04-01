@@ -1,0 +1,12 @@
+"JobRole","Department","headcount","attritions","attrition_rate_pct","avg_income"
+Sales Representative,Sales,83,33,39.76,2626.0
+Laboratory Technician,Research & Development,259,62,23.94,3237.0
+Human Resources,Human Resources,52,12,23.08,4236.0
+Sales Executive,Sales,326,57,17.48,6924.0
+Research Scientist,Research & Development,292,47,16.1,3240.0
+Manufacturing Director,Research & Development,145,10,6.9,7295.0
+Healthcare Representative,Research & Development,131,9,6.87,7529.0
+Manager,Research & Development,54,3,5.56,17130.0
+Manager,Sales,37,2,5.41,16987.0
+Research Director,Research & Development,80,2,2.5,16034.0
+Manager,Human Resources,11,0,0.0,18089.0
